@@ -1,7 +1,7 @@
 ---
 title: "Christian Gunn"
 epithet: "Jasper Gunn's widow, and the one name for his wife that her own will confirms"
-birth: "Unknown"
+birth: "c. 1610"
 death: "1690"
 birthplace: "Unknown"
 deathplace: "Milford, Connecticut Colony"
