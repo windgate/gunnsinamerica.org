@@ -4,6 +4,7 @@ import { getCollection, getEntry } from 'astro:content';
 import PhotoCollection from '../../components/PhotoCollection.astro';
 import { getCollectionForPerson } from '../../data/photo-collections';
 import familyLinks from '../../data/family-db-links.json';
+import { yearOnly } from '../../utils/dates';
 
 export async function getStaticPaths() {
   const people = await getCollection('people');
@@ -42,7 +43,7 @@ const tocItems = headingMatches.map((m, i) => ({
 const showToc = tocItems.length >= 4;
 ---
 
-<BaseLayout title={d.title} description={d.epithet ?? [d.birth, d.death].filter(Boolean).join(' – ')}>
+<BaseLayout title={d.title} description={d.epithet ?? [yearOnly(d.birth), d.death].filter(Boolean).join(' – ')}>
 
   <div class="person-page">
 
@@ -61,7 +62,7 @@ const showToc = tocItems.length >= 4;
       <h1>{d.title}</h1>
       {d.epithet && <p class="person-epithet">{d.epithet}</p>}
       <div class="person-meta">
-        {d.birth      && <div class="meta-item"><strong>Born</strong>{d.birth}</div>}
+        {d.birth      && <div class="meta-item"><strong>Born</strong>{yearOnly(d.birth)}</div>}
         {d.death      && <div class="meta-item"><strong>Died</strong>{d.death}</div>}
         {d.birthplace && <div class="meta-item"><strong>Birthplace</strong>{d.birthplace}</div>}
         {d.deathplace && <div class="meta-item"><strong>Deathplace</strong>{d.deathplace}</div>}
