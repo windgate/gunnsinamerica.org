@@ -1,14 +1,20 @@
 ---
 title: "The Raid on Hatfield, 1677"
+subtitle: "A frontier town, a winter rescue, and a war that did not end"
 description: "On September 19, 1677, Native raiders struck Hatfield, Massachusetts, killed twelve colonists, and carried seventeen captives toward Canada. The raid, and the winter rescue that followed, showed that King Philip's War had not ended on the upper Connecticut."
-pubDate: 2026-12-02
-draft: true
+date: 2026-12-02
+era: "Colonial"
+eraLabel: "Colonial New England"
+dateRange: "1677–1678"
+keyFigure: "Benjamin Waite"
+location: "Hatfield, Massachusetts"
 tags:
   - King Philip's War
   - Hatfield
   - Deerfield
   - Captivity
   - Allis family
+draft: true
 ---
 
 On September 19, 1677, a war party of about fifty Native fighters struck Hatfield, Massachusetts, a Connecticut River town that believed the war was over.[^hough][^stockwell][^allis] By most counts they killed twelve colonists, took seventeen captives, and burned seven houses and barns.[^jennings][^waite] Then they withdrew north toward Canada. The raid showed that the formal end of King Philip's War had settled little on the frontier.
