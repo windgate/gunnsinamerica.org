@@ -8,6 +8,8 @@ eraLabel: "Colonial New England"
 dateRange: "1677–1678"
 keyFigure: "Benjamin Waite"
 location: "Hatfield, Massachusetts"
+sortYear: 1677
+sortOrder: 0
 tags:
   - King Philip's War
   - Hatfield
