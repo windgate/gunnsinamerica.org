@@ -10,6 +10,11 @@ keyFigure: "Benjamin Waite"
 location: "Hatfield, Massachusetts"
 sortYear: 1677
 sortOrder: 0
+people:
+  - name: "Sarah Day Kellogg"
+    role: "Widow of Nathaniel Gunn, Jasper Gunn's son; killed in the raid with her infant son Joseph"
+  - name: "Samuel Gunn"
+    role: "Her son by Nathaniel Gunn, about fourteen; survived the raid"
 tags:
   - King Philip's War
   - Hatfield
@@ -19,7 +24,7 @@ tags:
 draft: true
 ---
 
-On September 19, 1677, a war party of about fifty Native fighters struck Hatfield, Massachusetts, a Connecticut River town that believed the war was over.[^hough][^stockwell][^allis] By most counts they killed twelve colonists, took seventeen captives, and burned seven houses and barns.[^jennings][^waite] Then they withdrew north toward Canada. The raid showed that the formal end of King Philip's War had settled little on the frontier.
+On September 19, 1677, a war party of about fifty Native fighters struck Hatfield, Massachusetts, a Connecticut River town that believed the war was over.[^hough][^stockwell][^allis] By most counts they killed twelve colonists, took seventeen captives, and burned seven houses and barns.[^jennings][^waite] Then they withdrew north toward Canada. Among the dead was Sarah Day Kellogg, a daughter-in-law of Jasper Gunn and the mother of Deacon Samuel Gunn.[^savage] The raid showed that the formal end of King Philip's War had settled little on the frontier.
 
 ## A war that did not end
 
@@ -37,6 +42,12 @@ By the traditional account, the attack came about eleven in the morning. Most of
 Contemporary sources name Ashpelon as the leader. Quentin Stockwell, one of his captives, called him "the Indian Captain."[^stockwell] His origins are told differently. The title of an 1859 collection of papers describes the raiders as a party from Canada,[^hough] and a family history adds that they acted with French encouragement.[^allis]
 
 The party took the Hatfield captives up the valley and raided Deerfield the same day. Stockwell dates his own capture there to September 19, "between sunset and dark," and says he was brought into the company of the Hatfield captives, then about a mile off.[^stockwell] Counts of the whole group differ. Seventeen came from Hatfield, mostly women and children.[^jennings] One genealogy says four men were taken at Deerfield, which makes twenty-one.[^allis] Stockwell's modern editor says twenty-five.[^stockwell] The column crossed the Connecticut at the mouth of the Deerfield River and went on by way of Squakheag (Northfield) to Chambly on the Richelieu River.[^stockwell]
+
+## Sarah Day Kellogg and the Gunn family
+
+Sarah Day married Nathaniel Gunn, Jasper Gunn's son, in Springfield on November 17, 1658.[^famouskin] After Nathaniel's death she married Samuel Kellogg of Hatfield on November 24, 1664.[^savage] Savage's genealogical dictionary lists the Kelloggs' children and notes that the youngest, Joseph, born in 1676, was killed with his mother on September 19, 1677.[^savage][^day]
+
+Sarah's son Samuel Gunn, then about fourteen, survived. No record places him that day. Many of Hatfield's men and boys were working in the fields, so he may have been away from the houses outside the palisade, but that is conjecture. His father had been dead for more than a decade, so the raid left him without either birth parent.
 
 ## The rescue
 
@@ -73,3 +84,6 @@ Stockwell's narrative suggests the raid was not an isolated blow at the end of a
 [^metacom]: Small State, Big History, [on Metacom's death](https://smallstatebighistory.com/?p=6446).
 [^atherton]: Wikipedia, ["Hope Atherton"](https://en.wikipedia.com/wiki/Hope_Atherton).
 [^later]: Wikipedia, ["Raid on Haverhill (1697)"](https://en.Wikipedia.com/wiki/Raid_on_Haverhill_(1697)) (the 1688 raid on Hatfield) and ["Raid on Deerfield"](https://www.wikipedia.com/wiki/Deerfield_Raid) (1704).
+[^savage]: James Savage, *A Genealogical Dictionary of the First Settlers of New England* (Boston, 1860–62), Kellogg entry, as quoted at [WeRelate: Samuel Kellogg](https://www.werelate.org/wiki/Person:Samuel_Kellogg_%284%29) and [WeRelate: Samuel Kellogg and Sarah Day](https://www.werelate.org/wiki/Family:Samuel_Kellogg_and_Sarah_Day_%281%29).
+[^famouskin]: FamousKin, ["Sarah Day"](https://famouskin.com/family-group.php?name=15523), listing her marriages to Nathaniel Gunn (1658) and Samuel Kellogg (1664). A secondary genealogy.
+[^day]: ["Robert Day and Editha Stebbins"](https://oliveandeliza.com/boyd/day/robertandeditha.html), a Day family genealogy that records Sarah's death at Hatfield on September 19, 1677, with her son Joseph.
