@@ -59,6 +59,11 @@ That spring brought the Black Hawk War. Black Hawk and his followers, displaced 
 
 Aaron left La Moille for Hennepin and enlisted in the militia under Colonel John Strawn. His name appears in an 1885 Bureau County history's list of volunteers, and he served twenty-nine days.[^3][^5]
 
+<figure class="float-right" style="width: max(50%, min(100%, 320px));">
+  <img src="/images/voices/1887-attack-on-ament-cabin.png" alt="Engraving of a man falling after being shot outside a log cabin, with two armed men in the doorway and a group of warriors among the trees beyond" width="1542" height="1020">
+  <figcaption>"Phillipa Killed, and Ament's Cabin Attacked." Engraving, artist unknown, first published in 1878 in Nehemiah Matson's <em>Memories of Shaubena</em>.</figcaption>
+</figure>
+
 The most often told episode of these years took place at John Ament's cabin near Princeton. Aaron was one of a small party that went there to recover Ament's household goods. The party was attacked, and a young man named Phillips was killed. According to an account written by Aaron's son [Moses Winters Gunn](/people/moses-winters-gunn-1839/), Aaron and Sylvester Brigham held the doorway with fixed bayonets while a boy rode to Hennepin for help.[^3]
 
 Moses explicitly challenged a published history that gave Aaron's role to Ament. His account is important family testimony, but it was written sixty-five years after the event and reflects the experience and attitudes of the settlers. Its details remain to be compared with other accounts, including Indigenous perspectives on the war. It appears in full in [The Hampshire Colony](/voices/the-hampshire-colony/).
