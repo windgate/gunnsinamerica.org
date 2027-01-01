@@ -86,6 +86,11 @@ Her family ties also reached into reform circles. Williamson Durley, her sister 
 
 ## Music in the Home
 
+<figure class="float-right">
+  <img src="/images/an-interesting-piano.jpg" alt="Rosewood square grand piano by Hallett &amp; Cumston, its lid raised and sheet music on the stand, with a needlepoint-covered stool in front" width="3024" height="4032">
+  <figcaption>Nancy's piano, a Hallett &amp; Cumston square grand, at the LaSalle County Historical Society Museum, Utica, Illinois. Courtesy of the LaSalle County Historical Society.</figcaption>
+</figure>
+
 One of the few close views of Nancy as an individual comes from three of her great-granddaughters, Marjorie Corbin Ralston, Lois Corbin Smith and Mary Alice Holladay Sies. In [An Interesting Piano](/voices/an-interesting-piano/), they relate that she longed for a piano in the new house. Aaron ordered a rosewood square grand from Boston, and it eventually reached the Illinois farm. Nancy played it, and succeeding generations learned music on it. The nameboard identifies the maker as Hallett & Cumston.[^piano]
 
 Family tradition also holds that the instrument had been used in a Boston concert by the Swedish soprano Jenny Lind before its journey west. The maker's dates and Lind's American tour overlap, but the concert story remains unverified. The piano is now held by the LaSalle County Historical Society Museum in Utica, Illinois.
